@@ -61,11 +61,11 @@ cask "backup" do
     end
   end
 
-  version "0.4.27"
+  version "0.4.28"
 
   on_macos do
     on_arm do
-      sha256 "70d0440fbe6fc8df651ee923acd1b28611532166733e114ddc0d62f7e053e948"
+      sha256 "bef16c062da028c659f89b78a5d33ecbfb962ee2d761b703267536e1a100fa68"
       url "#{GitHubHelper.release_asset_url("#{version}", "backup_#{version}_darwin_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -74,7 +74,7 @@ cask "backup" do
         ]
     end
     on_intel do
-      sha256 "d4a78d63add6c4ac1d9df6da251710ecbe13ac32a4e6198074bf950dfdd42bff"
+      sha256 "7115f867728d31d3d5c2671ff95f24da61f945b919f01872736ba85815b0b009"
       url "#{GitHubHelper.release_asset_url("#{version}", "backup_#{version}_darwin_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -85,7 +85,7 @@ cask "backup" do
   end
   on_linux do
     on_arm do
-      sha256 "8e70804faf27a12207b972615eeac0ab2fce0423c969d2ab9bad7ecb3d460a84"
+      sha256 "a2c3a97a1f1b6f6e8f7a8088b5a7184971ae7a35c8a9a17edde99badb1d6457c"
       url "#{GitHubHelper.release_asset_url("#{version}", "backup_#{version}_linux_aarch64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -94,7 +94,7 @@ cask "backup" do
         ]
     end
     on_intel do
-      sha256 "1ef35c8687364b0f63f54752f6fa903a406408dc8dd399256172313ee00e0ec7"
+      sha256 "6f205885efd8e3b924852ce7d7a0c0a2ed3ad0af2b147c6664a1e5a1da3c7069"
       url "#{GitHubHelper.release_asset_url("#{version}", "backup_#{version}_linux_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
