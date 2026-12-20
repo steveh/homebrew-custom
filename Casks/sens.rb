@@ -61,11 +61,11 @@ cask "sens" do
     end
   end
 
-  version "0.1.57"
+  version "0.1.58"
 
   on_macos do
     on_arm do
-      sha256 "f75e77136ccc8771c98588d6e58dd795aa88408e4ba5a77a67f0ce578959ca25"
+      sha256 "431296497833761119b6f6b29eb3137569d51b6919b2d3e8c350b53b668c2dab"
       url "#{GitHubHelper.release_asset_url("#{version}", "sens_#{version}_darwin_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -74,7 +74,7 @@ cask "sens" do
         ]
     end
     on_intel do
-      sha256 "b4a42b5533b213a86e997d2fa0c79ae8c83c365fb56fe21b523de6e735186d5d"
+      sha256 "fffb75b0bd918d4fae91e899b4a4d474d17ac6a2c63028629f683e30239d1962"
       url "#{GitHubHelper.release_asset_url("#{version}", "sens_#{version}_darwin_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -85,7 +85,7 @@ cask "sens" do
   end
   on_linux do
     on_arm do
-      sha256 "74ca9bbdb5e3dfc2ed7512b0d30bc95267fbc64d7b56982c1a41b12b3a3d5ea3"
+      sha256 "1a393b875b6d8540f957dc0114361852efb74103bd1f62fb9c8c60d0eff3f377"
       url "#{GitHubHelper.release_asset_url("#{version}", "sens_#{version}_linux_aarch64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -94,7 +94,7 @@ cask "sens" do
         ]
     end
     on_intel do
-      sha256 "1bfc299db804e4d6f1de71eba1eadaf2dfcdd2bb9e2ffa0a00486c54ac4c622b"
+      sha256 "02dbe6266f2b44edcae1e9916e7c37a2db8f415dc0251236ab25436ea7993005"
       url "#{GitHubHelper.release_asset_url("#{version}", "sens_#{version}_linux_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
