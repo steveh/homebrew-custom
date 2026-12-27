@@ -61,11 +61,11 @@ cask "power" do
     end
   end
 
-  version "1.5.31"
+  version "1.5.32"
 
   on_macos do
     on_arm do
-      sha256 "703b35617402432e062c15a9362960293449a83f6fbadd20d93f9206ff812c3a"
+      sha256 "c4f56801c8d2a002739ac8f6e57d41ed5eef933ecbe4cf86c6b9133c34fffce2"
       url "#{GitHubHelper.release_asset_url("#{version}", "power_#{version}_darwin_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -74,7 +74,7 @@ cask "power" do
         ]
     end
     on_intel do
-      sha256 "fb4ee9133bfb471fe977e4edaf508c7bcfee2aa5a8342dbd464e8e81f83a414a"
+      sha256 "8bbf170c0c3c37337110d97b637da78b935d0090158a37e31c64c7c0dbe889ee"
       url "#{GitHubHelper.release_asset_url("#{version}", "power_#{version}_darwin_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -85,7 +85,7 @@ cask "power" do
   end
   on_linux do
     on_arm do
-      sha256 "6a5003469e30005e12a8a8a39e8bedd3f9fa69b4f4493c5ff0e75297445dda15"
+      sha256 "4bad7059f2e5c4111166c0ccdfbffa38f343752ed8830bbe967efef9aa3bcf38"
       url "#{GitHubHelper.release_asset_url("#{version}", "power_#{version}_linux_aarch64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -94,7 +94,7 @@ cask "power" do
         ]
     end
     on_intel do
-      sha256 "1ecdabcc83973c67a8aa8a31abab725c1958da2945754fcb02f61721ac7216ae"
+      sha256 "bedde3191a99a750c6a98ee852470d24e70687fbbfcc4cad5230ad9c930cd626"
       url "#{GitHubHelper.release_asset_url("#{version}", "power_#{version}_linux_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
